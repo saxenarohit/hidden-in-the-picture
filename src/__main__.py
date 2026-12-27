@@ -1,4 +1,4 @@
-"""Command line: python -m hitp <step> RUN [options]. See README.md for the full sequence."""
+"""Command line: python -m src <step> RUN [options]. See README.md for the full sequence."""
 import argparse
 import shlex
 from pathlib import Path
@@ -8,7 +8,7 @@ from .runio import Run
 
 
 def main():
-    ap = argparse.ArgumentParser(prog="python -m hitp", description=__doc__)
+    ap = argparse.ArgumentParser(prog="python -m src", description=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     def cmd(name, help_, workers=4):

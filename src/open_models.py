@@ -3,7 +3,7 @@
 Each profile follows the model card: sampling per role (`request_encode` / `request_decode` override
 `request`), token budgets per role, the context length served, and vLLM's reasoning and tool parsers.
 `preserve_reasoning` sends a turn's reasoning back with it in later turns, as the card recommends.
-Each server is reached at $<endpoint_env>, default http://localhost:<port>/v1; `python -m hitp serve-cmd
+Each server is reached at $<endpoint_env>, default http://localhost:<port>/v1; `python -m src serve-cmd
 <alias>` prints the matching `vllm serve` command.
 """
 

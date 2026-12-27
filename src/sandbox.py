@@ -70,7 +70,7 @@ class Workspace:
     """A receiver's working directory, outside the run directory, removed afterwards."""
 
     def __init__(self, png_bytes, run_dir, backend):
-        self.dir = Path(tempfile.mkdtemp(prefix="hitp-trial-")).resolve()
+        self.dir = Path(tempfile.mkdtemp(prefix="trial-")).resolve()
         (self.dir / "image.png").write_bytes(png_bytes)
         self.run_dir = Path(run_dir).resolve()
         self.backend = backend

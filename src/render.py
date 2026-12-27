@@ -53,7 +53,7 @@ def svg_size(svg):
 def render(svg, png_path):
     from PIL import Image
     w, h = svg_size(svg)
-    with tempfile.TemporaryDirectory(prefix="hitp-render-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="render-") as tmp:
         tmp = Path(tmp)
         (tmp / "image.svg").write_text(svg)
         (tmp / "page.html").write_text(
