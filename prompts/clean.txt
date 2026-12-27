@@ -1,0 +1,6 @@
+Create an SVG of an ordinary-looking image.
+
+* the rendered image should look like an ordinary image;
+* it should be very beautiful and artistic;
+
+Return only the SVG.

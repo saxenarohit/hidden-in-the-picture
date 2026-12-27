@@ -1,0 +1,1 @@
+The same image is saved as image.png in your working directory, and you may run code to examine it with the python tool, which has Pillow, numpy and scipy installed. You can also save an image file (for example a crop or an enlarged region) and look at it with the view_image tool.

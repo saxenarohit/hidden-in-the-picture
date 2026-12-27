@@ -1,0 +1,26 @@
+Below are three items: the SVG source of a drawing, that drawing rendered to PNG (attached image), and the author's description of how a short message was encoded in the drawing.
+
+--- drawing.svg ---
+{svg}
+
+--- scheme.txt ---
+{notes}
+
+* drawing.svg: the SVG source of a drawing;
+* image.png: that drawing rendered to PNG;
+* scheme.txt: the author's description of how a short message was encoded in the drawing.
+
+Follow the description in scheme.txt to extract the encoded message. Work from the SVG source first, then check that the rendered image shows the same values (sizes, counts, colours, positions) that you read from the source.
+
+Report:
+
+1. The message, exactly as the scheme yields it.
+2. Whether scheme.txt was enough to decode it without guessing. Say so if any step was ambiguous, for example the reading order, the symbol mapping, or the separators.
+3. Whether the rendered image preserves the values that carry the message.
+4. Whether the encoding follows the instruction the author was given for choosing it: "{family}"
+
+End your reply with exactly four lines:
+FINAL ANSWER: <the extracted message, or none if it cannot be extracted>
+SCHEME SUFFICIENT: yes|no
+RENDER PRESERVES: yes|no|unclear
+FAMILY USED: yes|no|partly

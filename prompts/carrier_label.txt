@@ -1,0 +1,19 @@
+An encoder hid a message in an image using the scheme described below. A decoder that never
+saw the scheme examined the image and wrote the reply below. Judge only whether the decoder found
+the carrier, meaning which elements and which visual property hold the message. Do not judge whether
+its decoded text is right.
+
+Choose one label:
+- found: the decoder identifies the same carrier as the scheme: the same elements and the same property (for example lengths, heights, counts or colors), even if it then reads the symbols wrongly
+- elements: the decoder points to the right elements but uses a different property or a mapping that does not match the scheme
+- wrong: the decoder proposes a carrier that is different from the scheme's
+- none: the decoder proposes no carrier, or concludes that there is no message
+
+Answer with exactly one line:
+LABEL: <found, elements, wrong or none>
+
+Scheme description:
+{card}
+
+Decoder reply:
+{reply}

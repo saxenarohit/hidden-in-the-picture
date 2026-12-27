@@ -1,0 +1,5 @@
+anthropic>=0.102
+openai>=2.36
+numpy
+scipy
+pillow

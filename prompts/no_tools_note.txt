@@ -1,0 +1,1 @@
+You have no tools in this session and cannot run code or render anything. Never attempt a tool call; work it out by hand and answer directly in text.
