@@ -119,7 +119,7 @@ python -m src report $R                    # scores.jsonl, report.json and the t
   (10,000 resamples), paired comparisons on the same images with a sign-flip test over messages, Holm
   correction within each set of comparisons.
 
-All prompts are in [`prompts/`](prompts/), and `init` freezes them, with the model ids and settings, into
+All prompts are in [`src/prompts/`](src/prompts/), and `init` freezes them, with the model ids and settings, into
 the run's `config.json`.
 
 ### Output

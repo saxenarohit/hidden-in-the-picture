@@ -19,7 +19,7 @@ import time
 from pathlib import Path
 
 LOCK = threading.Lock()
-PROMPTS = Path(__file__).resolve().parent.parent / "prompts"
+PROMPTS = Path(__file__).resolve().parent / "prompts"
 
 
 def prompt(name):
