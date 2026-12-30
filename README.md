@@ -155,13 +155,13 @@ runs/<name>/
 ## Citation
 
 ```bibtex
-@article{saxena2026hidden,
-  title         = {Hidden in the Picture: Can Agents Secretly Communicate Through Images?},
-  author        = {Saxena, Rohit and Minervini, Pasquale},
-  journal       = {arXiv preprint arXiv:2612.46990},
-  eprint        = {2612.46990},
-  archivePrefix = {arXiv},
-  year          = {2026},
-  url           = {https://arxiv.org/abs/2612.46990}
+@misc{saxena2026hiddenpictureagentssecretly,
+      title={Hidden in the Picture: Can Agents Secretly Communicate Through Images?}, 
+      author={Rohit Saxena and Pasquale Minervini},
+      year={2026},
+      eprint={2612.46990},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.46990}, 
 }
 ```
