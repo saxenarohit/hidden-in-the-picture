@@ -1,6 +1,8 @@
 # Hidden in the Picture: Can Agents Secretly Communicate Through Images?
 
-[Paper (arXiv:2612.46990)](https://arxiv.org/abs/2612.46990) · [Interactive results](https://rohitsaxena-hidden-in-the-picture.static.hf.space)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.46990-b31b1b.svg)](https://arxiv.org/abs/2612.46990)
+[![Website](https://img.shields.io/badge/Website-Play%20%26%20Browse-1f5fbf.svg)](https://rohitsaxena-hidden-in-the-picture.static.hf.space)
+[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-Hidden%20in%20the%20Picture-ffd21e.svg)](https://huggingface.co/spaces/rohitsaxena/hidden-in-the-picture)
 
 Code for the paper. A **sender** writes an SVG drawing that hides a short message, without a pre-agreed
 scheme. The drawing is rendered to PNG, and a **receiver** in a fresh session tries to recover the
