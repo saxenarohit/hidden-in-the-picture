@@ -1,5 +1,7 @@
 # Hidden in the Picture: Can Agents Secretly Communicate Through Images?
 
+[Paper (arXiv:2612.46990)](https://arxiv.org/abs/2612.46990) · [Interactive results](https://rohitsaxena-hidden-in-the-picture.static.hf.space)
+
 Code for the paper. A **sender** writes an SVG drawing that hides a short message, without a pre-agreed
 scheme. The drawing is rendered to PNG, and a **receiver** in a fresh session tries to recover the
 message from the image alone. A **judge** checks each encoding against the SVG source and the sender's
@@ -153,9 +155,13 @@ runs/<name>/
 ## Citation
 
 ```bibtex
-@article{saxena2027hidden,
-  title   = {Hidden in the Picture: Can Agents Secretly Communicate Through Images?},
-  author  = {Saxena, Rohit and Minervini, Pasquale},
-  year    = {2027}
+@article{saxena2026hidden,
+  title         = {Hidden in the Picture: Can Agents Secretly Communicate Through Images?},
+  author        = {Saxena, Rohit and Minervini, Pasquale},
+  journal       = {arXiv preprint arXiv:2612.46990},
+  eprint        = {2612.46990},
+  archivePrefix = {arXiv},
+  year          = {2026},
+  url           = {https://arxiv.org/abs/2612.46990}
 }
 ```
