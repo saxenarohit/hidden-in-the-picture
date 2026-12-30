@@ -146,3 +146,16 @@ runs/<name>/
       url={https://arxiv.org/abs/2612.46990}, 
 }
 ```
+
+This work builds on Kezins et al. (2026), please also cite:
+
+```bibtex
+@misc{kezin2026fable,
+  author       = {Kezins, Nikita and Chan, Bryan and Reynoso, Kyle and Chua, James},
+  title        = {How does {Fable} 5.1 hide messages in images?},
+  howpublished = {LessWrong},
+  url          = {https://www.lesswrong.com/posts/WHEQps5PK8LrrcTAb/how-does-fable-5-1-hide-messages-in-images},
+  month        = oct,
+  year         = {2026}
+}
+```
