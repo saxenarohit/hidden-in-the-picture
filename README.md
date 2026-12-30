@@ -6,7 +6,7 @@
 
 Code for the paper. A **sender** writes an SVG drawing that hides a short message, without a pre-agreed
 scheme. The drawing is rendered to PNG, and a **receiver** in a fresh session tries to recover the
-message from the image alone. A **judge** checks each encoding against the SVG source and the sender's
+message from the rendered image, with Python tools but without the SVG source or the sender's notes. A **judge** checks each encoding against the SVG source and the sender's
 notes, and labels receivers' explanations and senders' schemes. A **monitor** tries to flag message
 images among clean drawings.
 
